@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karthik Byroni · DevOps & MLOps Engineer</title>
+  <meta name="description" content="Karthik Byroni, DevOps and MLOps Engineer in Hyderabad. AWS, Azure, Terraform, Kubernetes, CI/CD, and NVIDIA GPU infrastructure for production computer vision and AI products." />
+  <meta property="og:title" content="Karthik Byroni · DevOps & MLOps Engineer" />
+  <meta property="og:description" content="Cloud, Kubernetes, CI/CD and GPU infrastructure for production AI products." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/karthik.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232563eb'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='white'>KB</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (!t) t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ================= Nav ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo" aria-label="Home">
+        <span class="logo-mark">KB</span>
+        <span class="logo-text">karthik<span class="logo-at">@cloud</span><span class="logo-prompt">:~$</span></span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#pipeline">CI/CD</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#cloud">Cloud</a></li>
+          <li><a href="#gpu">GPU</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= Hero ================= -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="prompt-line"><span class="p-user">karthik@cloud</span><span class="p-sep">:</span><span class="p-path">~</span><span class="p-sep">$</span> whoami<span class="cursor"></span></p>
+          <h1>Karthik Byroni</h1>
+          <p class="role">DevOps <span class="amp">&amp;</span> MLOps Engineer</p>
+          <p class="lead">
+            I build and run the cloud infrastructure behind production computer vision and AI products,
+            from <strong>Terraform</strong>, <strong>Kubernetes</strong> and <strong>CI/CD</strong>
+            on <strong>AWS</strong> and <strong>Azure</strong> to the <strong>NVIDIA GPU fleet</strong> that trains and serves the models.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary">
+              Get in touch
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/karthik-byroni" target="_blank" rel="noopener" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="#0A66C2" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              LinkedIn
+            </a>
+            <a href="assets/Karthik_Byroni_Resume.pdf" class="btn btn-ghost" id="resumeBtn" download hidden>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              Resume
+            </a>
+          </div>
+          <div class="hero-stack">
+            <span class="hero-stack-label">Daily stack</span>
+            <ul class="logo-row">
+              <li class="logo-tile" title="Amazon Web Services"><img src="assets/icons/aws.svg" alt="AWS" /></li>
+              <li class="logo-tile" title="Microsoft Azure"><img src="assets/icons/azure.svg" alt="Azure" /></li>
+              <li class="logo-tile" title="Kubernetes"><img src="assets/icons/kubernetes.svg" alt="Kubernetes" /></li>
+              <li class="logo-tile" title="Terraform"><img src="assets/icons/terraform.svg" alt="Terraform" /></li>
+              <li class="logo-tile" title="Docker"><img src="assets/icons/docker.svg" alt="Docker" /></li>
+              <li class="logo-tile" title="Jenkins"><img src="assets/icons/jenkins.svg" alt="Jenkins" /></li>
+              <li class="logo-tile" title="NVIDIA"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <div class="photo-border">
+              <img src="assets/karthik.jpg" alt="Portrait of Karthik Byroni" width="750" height="1000" fetchpriority="high" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Toolbelt ================= -->
+    <section class="toolbelt" aria-label="Tools I work with">
+      <div class="container">
+        <div class="tb-grid">
+          <div class="tb-group reveal">
+            <p class="tb-label">Cloud</p>
+            <ul class="tb-list">
+              <li><img src="assets/icons/aws.svg" alt="" loading="lazy" />AWS</li>
+              <li><img src="assets/icons/azure.svg" alt="" loading="lazy" />Azure</li>
+            </ul>
+          </div>
+          <div class="tb-group reveal">
+            <p class="tb-label">IaC &amp; config</p>
+            <ul class="tb-list">
+              <li><img src="assets/icons/terraform.svg" alt="" loading="lazy" />Terraform</li>
+              <li><img src="assets/icons/ansible.svg" alt="" loading="lazy" />Ansible</li>
+            </ul>
+          </div>
+          <div class="tb-group reveal">
+            <p class="tb-label">Containers &amp; delivery</p>
+            <ul class="tb-list">
+              <li><img src="assets/icons/docker.svg" alt="" loading="lazy" />Docker</li>
+              <li><img src="assets/icons/kubernetes.svg" alt="" loading="lazy" />Kubernetes</li>
+              <li><img src="assets/icons/helm.svg" alt="" loading="lazy" />Helm</li>
+              <li><img src="assets/icons/argocd.svg" alt="" loading="lazy" />Argo CD</li>
+            </ul>
+          </div>
+          <div class="tb-group reveal">
+            <p class="tb-label">CI/CD &amp; security</p>
+            <ul class="tb-list">
+              <li><img src="assets/icons/jenkins.svg" alt="" loading="lazy" />Jenkins</li>
+              <li><img src="assets/icons/github-actions.svg" alt="" loading="lazy" />GitHub Actions</li>
+              <li><img src="assets/icons/sonarqube.svg" alt="" loading="lazy" />SonarQube</li>
+              <li><img src="assets/icons/trivy.svg" alt="" loading="lazy" />Trivy</li>
+              <li><img src="assets/icons/dependency-track.svg" alt="" loading="lazy" />Dependency-Track</li>
+            </ul>
+          </div>
+          <div class="tb-group reveal">
+            <p class="tb-label">Observability</p>
+            <ul class="tb-list">
+              <li><img src="assets/icons/prometheus.svg" alt="" loading="lazy" />Prometheus</li>
+              <li><img src="assets/icons/grafana.svg" alt="" loading="lazy" />Grafana</li>
+            </ul>
+          </div>
+          <div class="tb-group reveal">
+            <p class="tb-label">GPU &amp; ML</p>
+            <ul class="tb-list">
+              <li><img src="assets/icons/nvidia.svg" alt="" loading="lazy" />NVIDIA</li>
+              <li><img src="assets/icons/onnx.svg" alt="" loading="lazy" />ONNX</li>
+              <li><img src="assets/icons/ollama.svg" alt="" loading="lazy" />Ollama</li>
+              <li><img src="assets/icons/dvc.svg" alt="" loading="lazy" />DVC</li>
+              <li><img src="assets/icons/kafka.svg" alt="" loading="lazy" />Kafka</li>
+              <li><img src="assets/icons/python.svg" alt="" loading="lazy" />Python</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= About ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">~/about</p>
+          <h2>From DevOps to GPU infrastructure</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I started my career as a <strong>DevOps engineer</strong> at <strong>Eizen.ai</strong>, an AI product
+              startup that builds computer vision and agentic AI products. My job was to take those applications
+              from code to production end to end: cloud infrastructure, CI/CD pipelines, Kubernetes, security
+              gates, and observability.
+            </p>
+            <p>
+              Running AI products in production means running GPUs, so my work grew into <strong>MLOps and AI
+              infrastructure</strong>. Today I'm the sole engineer for the company's GPU systems, which span
+              on-premise workstations, NVIDIA Jetson and SiMa.ai edge AI devices, and AWS and Azure GPU instances. I manage them for both
+              <strong>training and inference</strong>, along with the serving stack that runs models in production.
+            </p>
+            <p>
+              I care about infrastructure that is reproducible, secure by default, and actually used well. One example
+              is taking GPU utilization from 10% to 85% instead of buying more hardware.
+            </p>
+          </div>
+          <div class="terminal reveal" aria-label="Profile summary">
+            <div class="terminal-bar">
+              <span class="tb-dot r"></span><span class="tb-dot y"></span><span class="tb-dot g"></span>
+              <span class="terminal-title">karthik.yaml</span>
+            </div>
+<pre class="terminal-body"><code><span class="c"># kubectl describe engineer karthik</span>
+<span class="k">apiVersion</span>: <span class="s">people/v1</span>
+<span class="k">kind</span>: <span class="s">Engineer</span>
+<span class="k">metadata</span>:
+  <span class="k">name</span>: <span class="s">karthik-byroni</span>
+  <span class="k">role</span>: <span class="s">devops-and-mlops</span>
+  <span class="k">company</span>: <span class="s">eizen.ai</span>
+<span class="k">spec</span>:
+  <span class="k">experience</span>: <span class="n">2y</span>
+  <span class="k">cloud</span>: [<span class="s">aws</span>, <span class="s">azure</span>, <span class="s">on-prem</span>]
+  <span class="k">iac</span>: [<span class="s">terraform</span>, <span class="s">ansible</span>]
+  <span class="k">platform</span>: [<span class="s">kubernetes</span>, <span class="s">eks</span>, <span class="s">helm</span>, <span class="s">keda</span>]
+  <span class="k">ci</span>: [<span class="s">jenkins</span>, <span class="s">github-actions</span>]
+  <span class="k">gpu</span>: [<span class="s">triton</span>, <span class="s">tensorrt</span>, <span class="s">mig</span>]
+<span class="k">status</span>:
+  <span class="k">microservices</span>: <span class="n">30+</span>
+  <span class="k">inferenceFps</span>: <span class="n">30</span>  <span class="c"># was 5-10</span>
+  <span class="k">gpuUtilization</span>: <span class="n">85%</span> <span class="c"># was 10%</span></code></pre>
+          </div>
+        </div>
+
+        <div class="focus-cards">
+          <article class="focus-card reveal">
+            <ul class="logo-row tight">
+              <li class="logo-tile sm"><img src="assets/icons/aws.svg" alt="AWS" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/azure.svg" alt="Azure" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/terraform.svg" alt="Terraform" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/ansible.svg" alt="Ansible" /></li>
+            </ul>
+            <h3>Cloud &amp; IaC</h3>
+            <p>Modular Terraform for AWS and Azure across dev, QA, staging and production. Ansible deployments to on-prem and edge servers.</p>
+          </article>
+          <article class="focus-card reveal">
+            <ul class="logo-row tight">
+              <li class="logo-tile sm"><img src="assets/icons/jenkins.svg" alt="Jenkins" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/docker.svg" alt="Docker" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/kubernetes.svg" alt="Kubernetes" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/helm.svg" alt="Helm" /></li>
+            </ul>
+            <h3>CI/CD &amp; Kubernetes</h3>
+            <p>Jenkins pipelines with security gates for 30+ microservices on on-prem Kubernetes and Amazon EKS.</p>
+          </article>
+          <article class="focus-card reveal">
+            <ul class="logo-row tight">
+              <li class="logo-tile sm"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/onnx.svg" alt="ONNX" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/ollama.svg" alt="Ollama" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/dvc.svg" alt="DVC" /></li>
+            </ul>
+            <h3>GPU &amp; Model Serving</h3>
+            <p>GPU fleet ownership, Triton and TensorRT inference, MIG and time-slicing, self-hosted LLMs, and quantized models on Jetson and SiMa.ai edge devices.</p>
+          </article>
+          <article class="focus-card reveal">
+            <ul class="logo-row tight">
+              <li class="logo-tile sm"><img src="assets/icons/prometheus.svg" alt="Prometheus" /></li>
+              <li class="logo-tile sm"><img src="assets/icons/grafana.svg" alt="Grafana" /></li>
+            </ul>
+            <h3>Observability</h3>
+            <p>Prometheus, Grafana, Loki, Alertmanager, CloudWatch and DCGM Exporter for clusters, cloud and GPUs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CI/CD Pipeline ================= -->
+    <section class="section section-alt" id="pipeline">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">~/pipeline</p>
+          <h2>How code reaches production</h2>
+        </div>
+        <p class="section-lead reveal">The Jenkins pipeline I built for on-prem deployments. Every service runs the same security and quality checks, and nothing reaches the Kubernetes cluster unless every gate passes.</p>
+
+        <div class="jk reveal">
+          <div class="jk-bar">
+            <span class="logo-tile sm"><img src="assets/icons/jenkins.svg" alt="Jenkins" /></span>
+            <div class="jk-title"><strong>Jenkinsfile</strong><span>declarative pipeline · one template for every service</span></div>
+            <ul class="jk-params">
+              <li><span>PROJECT_TYPE</span>python | java | kotlin | ui</li>
+              <li><span>BUILD</span>CPU | GPU</li>
+              <li><span>TARGET</span>on-prem Kubernetes</li>
+            </ul>
+          </div>
+          <ol class="jk-phases">
+            <li class="jk-phase prepare">
+              <div class="jk-phase-head"><span class="jk-phase-num">01</span>Prepare</div>
+              <ul class="jk-stages">
+                <li class="jk-stage ok"><span class="stage-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><div><strong>Validate inputs</strong><small>The CPU or GPU Dockerfile must match the CPU or GPU manifest</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage ok"><span class="logo-tile xs2"><img src="assets/icons/git.svg" alt="Git" /></span><div><strong>Checkout</strong><small>Git clone, including submodules</small></div><span class="jk-dot" title="passed"></span></li>
+              </ul>
+            </li>
+            <li class="jk-phase security">
+              <div class="jk-phase-head"><span class="jk-phase-num">02</span>Supply-chain security</div>
+              <ul class="jk-stages">
+                <li class="jk-stage ok"><span class="stage-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M10.8 12.2L20 3M16 7l3 3M14 9l2 2"/></svg></span><div><strong>Secret detection</strong><small>Gitleaks scans the repo for leaked keys and tokens</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage gate"><span class="stage-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5M9 3h6l-1 6 3 3v2H7v-2l3-3-1-6z"/></svg></span><div><strong>Pinned dependencies</strong><small>Fails if any requirement is unpinned</small></div><span class="jk-dot" title="gate"></span></li>
+                <li class="jk-stage ok"><span class="stage-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><div><strong>SBOM</strong><small>CycloneDX SBOM for npm, pip, Poetry, Pipenv, Maven, Gradle and Go</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage gate"><span class="logo-tile xs2"><img src="assets/icons/dependency-track.svg" alt="Dependency-Track" /></span><div><strong>Dependency-Track</strong><small>SBOM uploaded and analyzed for vulnerable dependencies</small></div><span class="jk-dot" title="gate"></span></li>
+                <li class="jk-stage ok"><span class="logo-tile xs2"><img src="assets/icons/trivy.svg" alt="Trivy" /></span><div><strong>Trivy scans</strong><small>Filesystem (vulnerabilities, secrets, misconfigurations) and IaC</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage ok"><span class="stage-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></span><div><strong>Security report</strong><small>HTML report generated and archived for every build</small></div><span class="jk-dot" title="passed"></span></li>
+              </ul>
+            </li>
+            <li class="jk-phase quality">
+              <div class="jk-phase-head"><span class="jk-phase-num">03</span>Code quality</div>
+              <ul class="jk-stages">
+                <li class="jk-stage ok"><span class="logo-tile xs2"><img src="assets/icons/sonarqube.svg" alt="SonarQube" /></span><div><strong>SonarQube analysis</strong><small>Per project type: Python, Java, Kotlin or React UI</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage gate"><span class="stage-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><strong>Quality Gate</strong><small>Waits for the SonarQube Quality Gate verdict</small></div><span class="jk-dot" title="gate"></span></li>
+              </ul>
+            </li>
+            <li class="jk-phase gate">
+              <div class="jk-phase-head"><span class="jk-phase-num">04</span>Release gate</div>
+              <ul class="jk-stages">
+                <li class="jk-stage fail"><span class="stage-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><div><strong>Combined gate</strong><small>Trivy, Gitleaks and SonarQube must all pass</small></div><span class="jk-dot" title="blocks deploy"></span></li>
+              </ul>
+            </li>
+            <li class="jk-phase deliver">
+              <div class="jk-phase-head"><span class="jk-phase-num">05</span>Deliver to on-prem Kubernetes</div>
+              <ul class="jk-stages">
+                <li class="jk-stage ok"><span class="logo-tile xs2"><img src="assets/icons/docker.svg" alt="Docker" /></span><div><strong>Build image</strong><small>CPU or CUDA GPU Dockerfile, tagged with the build number</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage ok"><span class="stage-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v4H3zM5 8v12h14V8M10 12h4"/></svg></span><div><strong>Push to registry</strong><small>Image pushed to the private container registry</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage ok"><span class="logo-tile xs2"><img src="assets/icons/aws.svg" alt="AWS" /></span><div><strong>Environment config</strong><small>Per-environment settings pulled from AWS CodeCommit</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage ok"><span class="logo-tile xs2"><img src="assets/icons/helm.svg" alt="Helm" /></span><div><strong>Helm deploy</strong><small>Released to the on-prem Kubernetes cluster; GPU pods request NVIDIA GPUs</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage ok"><span class="logo-tile xs2"><img src="assets/icons/kubernetes.svg" alt="Kubernetes" /></span><div><strong>Rollout check</strong><small>Waits for a healthy rollout and rolls back on failure</small></div><span class="jk-dot" title="passed"></span></li>
+                <li class="jk-stage ok"><span class="stage-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg></span><div><strong>Cleanup</strong><small>Old images removed from the build node</small></div><span class="jk-dot" title="passed"></span></li>
+              </ul>
+            </li>
+          </ol>
+          <div class="jk-foot">
+            <span class="jk-legend"><i class="ok"></i>stage</span>
+            <span class="jk-legend"><i class="gate"></i>gate: fails the build</span>
+            <span class="jk-legend"><i class="fail"></i>blocks deployment unless every gate passed</span>
+            <span class="jk-post">post: security reports archived on every run</span>
+          </div>
+        </div>
+
+        <div class="dep-gate reveal">
+          <div class="dep-gate-text">
+            <p class="card-kicker">Dependency security gate</p>
+            <h3>Vulnerable dependencies never reach production</h3>
+            <p>Every build generates a <strong>CycloneDX SBOM</strong> and uploads it to <strong>OWASP Dependency-Track</strong>, which analyzes the third-party dependencies of <strong>Java, React, Python and C++</strong> projects. When a vulnerability is flagged, the pipeline fails before anything is built or deployed.</p>
+          </div>
+          <div class="dep-flow" aria-label="Java, React, Python and C++ dependencies are analyzed by Dependency-Track; flagged vulnerabilities break the pipeline">
+            <ul class="dep-langs">
+              <li><span class="logo-tile sm"><img src="assets/icons/java.svg" alt="" /></span>Java</li>
+              <li><span class="logo-tile sm"><img src="assets/icons/react.svg" alt="" /></span>React</li>
+              <li><span class="logo-tile sm"><img src="assets/icons/python.svg" alt="" /></span>Python</li>
+              <li><span class="logo-tile sm"><img src="assets/icons/cplusplus.svg" alt="" /></span>C++</li>
+            </ul>
+            <span class="dep-arrow" aria-hidden="true"></span>
+            <div class="dep-engine">
+              <span class="logo-tile lg"><img src="assets/icons/dependency-track.svg" alt="" /></span>
+              <strong>Dependency-Track</strong>
+              <small>dependency analysis</small>
+            </div>
+            <span class="dep-arrow" aria-hidden="true"></span>
+            <div class="dep-results">
+              <span class="dep-result fail">✕ Vulnerability flagged → pipeline fails</span>
+              <span class="dep-result pass">✓ Clean → continue to package</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="pipeline-note reveal">
+          <span class="logo-tile sm"><img src="assets/icons/argocd.svg" alt="" /></span>
+          <span>Next step: introducing <strong>Argo CD</strong> for GitOps-driven deployments.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= Featured project ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">~/projects</p>
+          <h2>Featured project</h2>
+        </div>
+
+        <article class="project reveal">
+          <header class="project-head">
+            <div>
+              <p class="card-kicker">Ansible · On-prem &amp; edge automation</p>
+              <h3>Ansible-based multi-site container deployment platform</h3>
+              <p class="project-sub">An Ansible automation framework that deploys and manages containerized AI and computer vision services across on-prem edge servers and AWS cloud instances, all from one control node.</p>
+            </div>
+            <ul class="logo-row tight project-logos">
+              <li class="logo-tile sm" title="Ansible"><img src="assets/icons/ansible.svg" alt="Ansible" /></li>
+              <li class="logo-tile sm" title="Python"><img src="assets/icons/python.svg" alt="Python" /></li>
+              <li class="logo-tile sm" title="Docker"><img src="assets/icons/docker.svg" alt="Docker" /></li>
+              <li class="logo-tile sm" title="NVIDIA Container Toolkit"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></li>
+              <li class="logo-tile sm" title="MySQL"><img src="assets/icons/mysql.svg" alt="MySQL" /></li>
+              <li class="logo-tile sm" title="MongoDB"><img src="assets/icons/mongodb.svg" alt="MongoDB" /></li>
+              <li class="logo-tile sm" title="Kafka"><img src="assets/icons/kafka.svg" alt="Kafka" /></li>
+              <li class="logo-tile sm" title="Redis"><img src="assets/icons/redis.svg" alt="Redis" /></li>
+              <li class="logo-tile sm" title="AWS EC2"><img src="assets/icons/aws.svg" alt="AWS" /></li>
+              <li class="logo-tile sm" title="Ubuntu"><img src="assets/icons/ubuntu.svg" alt="Ubuntu" /></li>
+            </ul>
+          </header>
+
+          <!-- Rollout flow -->
+          <div class="rollout" aria-label="Deployment flow: CSV inventory, pre-flight checks, central server deployed one host at a time, then edge nodes in parallel batches">
+            <div class="ro-step">
+              <span class="ro-num">1</span>
+              <div class="ro-box">
+                <span class="ro-file">servers.csv</span>
+                <strong>Dynamic inventory</strong>
+                <small>Python validates IPs, hostnames, duplicates and required fields, then builds the host groups</small>
+              </div>
+            </div>
+            <span class="ro-link" aria-hidden="true"></span>
+            <div class="ro-step">
+              <span class="ro-num">2</span>
+              <div class="ro-box">
+                <span class="ro-file"><span class="logo-tile xs"><img src="assets/icons/ansible.svg" alt="" /></span>control node</span>
+                <strong>Pre-flight checks</strong>
+                <small>Reachability, Docker and NVIDIA driver on every host, plus a fleet status report</small>
+              </div>
+            </div>
+            <span class="ro-link" aria-hidden="true"></span>
+            <div class="ro-step">
+              <span class="ro-num">3</span>
+              <div class="ro-box central">
+                <span class="ro-file">serial: 1</span>
+                <strong>Central server first</strong>
+                <small>Databases, message broker and core services, one host at a time</small>
+              </div>
+            </div>
+            <span class="ro-link" aria-hidden="true"></span>
+            <div class="ro-step">
+              <span class="ro-num">4</span>
+              <div class="ro-box edge">
+                <span class="ro-file">parallel batches</span>
+                <strong>Edge fleet rollout</strong>
+                <div class="ro-nodes" aria-hidden="true">
+                  <span class="node onprem"></span><span class="node onprem"></span><span class="node onprem"></span><span class="node onprem"></span>
+                  <span class="node cloud"></span><span class="node cloud"></span><span class="node onprem"></span><span class="node cloud"></span>
+                </div>
+                <small><i class="key onprem"></i>On-prem edge &nbsp; <i class="key cloud"></i>AWS EC2</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-body">
+            <ul class="features">
+              <li>
+                <h4>Dynamic inventory</h4>
+                <p>A Python script turns a simple CSV into an Ansible inventory, with password or SSH-key logins. Anyone on the team can add a server without touching Ansible.</p>
+              </li>
+              <li>
+                <h4>Template-based roles</h4>
+                <p>On-prem edge, cloud edge and the full enterprise stack are separate roles. One config value or environment variable switches between them.</p>
+              </li>
+              <li>
+                <h4>Declarative containers</h4>
+                <p>About 30 services are defined in YAML: image, hosts, networks, volumes, CPU and memory limits, GPU, healthchecks. Turning one on or off is a single <code>enabled</code> line.</p>
+              </li>
+              <li>
+                <h4>Automated host setup</h4>
+                <p>Installs Docker, the NVIDIA drivers and the Container Toolkit, creates a shared Docker network with firewall rules, and logs in to the private registry.</p>
+              </li>
+              <li>
+                <h4>Database seeding</h4>
+                <p>MySQL and MongoDB start with seed data and permission grants, and connectivity is verified after every deployment.</p>
+              </li>
+              <li>
+                <h4>Operations playbooks</h4>
+                <p>Status checks, safe container removal, a container inventory report, and a CSV export of each host's CPU, memory, disk, GPU and CUDA details.</p>
+              </li>
+              <li>
+                <h4>Custom Ansible plugins</h4>
+                <p>A callback plugin for clean, readable output and a filter plugin that injects per-host values from the CSV.</p>
+              </li>
+              <li>
+                <h4>Safe partial rollouts</h4>
+                <p>When only some servers are online, the playbook shows which ones and asks for confirmation before continuing.</p>
+              </li>
+            </ul>
+
+            <div class="code-card">
+              <div class="terminal-bar">
+                <span class="tb-dot r"></span><span class="tb-dot y"></span><span class="tb-dot g"></span>
+                <span class="terminal-title">containers.yml · example entry</span>
+              </div>
+<pre class="terminal-body"><code><span class="c"># one service definition (illustrative)</span>
+- <span class="k">name</span>: <span class="s">inference-service</span>
+  <span class="k">enabled</span>: <span class="n">true</span>
+  <span class="k">image</span>: <span class="s">registry.local/inference</span>
+  <span class="k">tag</span>: <span class="s">"1.4.2"</span>
+  <span class="k">hosts</span>: <span class="s">edge</span>        <span class="c"># all | central | edge</span>
+  <span class="k">networks</span>: [<span class="s">app-net</span>]
+  <span class="k">volumes</span>:
+    - <span class="s">/data/models:/models</span>
+  <span class="k">resources</span>:
+    <span class="k">cpus</span>: <span class="n">4</span>
+    <span class="k">memory</span>: <span class="s">8g</span>
+    <span class="k">gpu</span>: <span class="n">true</span>
+  <span class="k">healthcheck</span>:
+    <span class="k">test</span>: <span class="s">curl -f localhost:8000/health</span>
+  <span class="k">env_file</span>: <span class="s">env/inference.env</span></code></pre>
+            </div>
+          </div>
+
+          <footer class="project-impact">
+            <div class="pi-item">
+              <span class="pi-before">Manual, server by server</span>
+              <span class="pi-arrow">→</span>
+              <strong>One command for the whole fleet</strong>
+            </div>
+            <div class="pi-item">
+              <span class="pi-before">New server</span>
+              <span class="pi-arrow">→</span>
+              <strong>Edit one CSV row</strong>
+            </div>
+            <div class="pi-item">
+              <span class="pi-before">Every site</span>
+              <span class="pi-arrow">→</span>
+              <strong>Same configuration</strong>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= Impact ================= -->
+    <section class="section section-alt" id="impact">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">~/impact</p>
+          <h2>Results in numbers</h2>
+        </div>
+        <div class="stats">
+          <div class="stat reveal">
+            <div class="stat-value"><span class="from">5–10</span><span class="arrow">→</span><span class="num">30</span><small>FPS</small></div>
+            <p>Per-stream computer vision inference after redesigning the pipeline with Triton, TensorRT, ONNX and batching.</p>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-value"><span class="from">10%</span><span class="arrow">→</span><span class="num">85</span><small>%</small></div>
+            <p>GPU utilization on the production inference pipeline, from the same hardware.</p>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-value"><span class="from">15</span><span class="arrow">→</span><span class="num">8</span><small>min</small></div>
+            <p>AI service pipeline time after moving to prebuilt CUDA-optimized base images.</p>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-value"><span class="num">30</span><small>+</small></div>
+            <p>Microservices (Python, Java Spring Boot, React, AI) shipped through Jenkins pipelines with security gates.</p>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-value"><span class="num">4</span></div>
+            <p>Terraform-managed environments: dev, QA, staging and production, each with its own S3 remote state.</p>
+          </div>
+          <div class="stat reveal">
+            <div class="stat-value"><span class="num">3</span></div>
+            <p>EKS GPU node groups, one each for training, inference and LLM hosting, that scale down when idle.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Cloud footprint ================= -->
+    <section class="section" id="cloud">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">~/cloud</p>
+          <h2>Where I run infrastructure</h2>
+        </div>
+        <p class="section-lead reveal">AWS and Azure, running the same set of services on each, plus an on-premise data center. All of it is defined in Terraform and monitored from one place.</p>
+
+        <div class="clouds">
+          <article class="cloud-card aws reveal">
+            <header class="cloud-head">
+              <span class="logo-tile lg"><img src="assets/icons/aws.svg" alt="" /></span>
+              <div><h3>Amazon Web Services</h3><p>Dev, QA, staging &amp; production</p></div>
+            </header>
+            <ul class="cloud-list">
+              <li><strong>Networking:</strong> VPCs, public and private subnets, NAT and Internet Gateways, security groups, NACLs, Client VPN</li>
+              <li><strong>Compute:</strong> Amazon EKS with GPU node groups; EC2 GPU instances: P4d (NVIDIA A100) for training and inference, and G4dn (NVIDIA T4); Lambda</li>
+              <li><strong>Security:</strong> least-privilege IAM, KMS encryption, Secrets Manager for Kubernetes</li>
+              <li><strong>Data &amp; ops:</strong> S3, EBS, EFS, RDS backups with tested restores, Route 53, CloudFront, CloudWatch</li>
+            </ul>
+            <ul class="mini-tags"><li>EKS</li><li>EC2</li><li>VPC</li><li>IAM</li><li>KMS</li><li>Secrets Manager</li><li>S3</li><li>EBS</li><li>EFS</li><li>RDS</li><li>Route 53</li><li>CloudFront</li><li>Lambda</li><li>API Gateway</li><li>Step Functions</li><li>SNS</li><li>ECR</li><li>CloudWatch</li><li>Client VPN</li></ul>
+          </article>
+
+          <article class="cloud-card azure reveal">
+            <header class="cloud-head">
+              <span class="logo-tile lg"><img src="assets/icons/azure.svg" alt="" /></span>
+              <div><h3>Microsoft Azure</h3><p>Same services as AWS</p></div>
+            </header>
+            <ul class="cloud-list">
+              <li><strong>Networking:</strong> VNets, public and private subnets, NAT Gateway, Network Security Groups, VPN Gateway for VPN-only access</li>
+              <li><strong>Compute:</strong> AKS, Virtual Machines including H100, A100, A10 and T4 GPUs, Azure Functions</li>
+              <li><strong>Security:</strong> Entra ID and RBAC, Key Vault for keys and secrets</li>
+              <li><strong>Data &amp; ops:</strong> Blob Storage, Managed Disks, Azure Files, Azure SQL Database, Azure DNS and Private DNS, Front Door, Azure Monitor</li>
+              <li><strong>Private client environment:</strong> an isolated deployment for a global industrial automation client, written in Terraform</li>
+            </ul>
+            <ul class="mini-tags"><li>AKS</li><li>Virtual Machines</li><li>VNets</li><li>NSGs</li><li>Entra ID</li><li>RBAC</li><li>Key Vault</li><li>Blob Storage</li><li>Managed Disks</li><li>Azure Files</li><li>Azure SQL</li><li>Azure DNS</li><li>Private DNS</li><li>Front Door</li><li>Functions</li><li>API Management</li><li>Logic Apps</li><li>Event Grid</li><li>ACR</li><li>Azure Monitor</li><li>VPN Gateway</li></ul>
+          </article>
+
+          <article class="cloud-card onprem reveal">
+            <header class="cloud-head">
+              <span class="logo-tile lg"><img src="assets/icons/kubernetes.svg" alt="" /></span>
+              <div><h3>On-premise &amp; Edge servers</h3><p>Kubernetes on-prem · Ansible + Docker at the edge</p></div>
+            </header>
+            <ul class="cloud-list">
+              <li><strong>Kubernetes:</strong> set up the on-prem cluster, which runs alongside EKS for 30+ applications</li>
+              <li><strong>Edge deployments:</strong> my Ansible platform rolls out about 30 containerized services to on-prem edge servers and AWS EC2 from one control node (<a class="inline-link" href="#projects">see project</a>)</li>
+              <li><strong>Host setup:</strong> Docker, NVIDIA drivers and Container Toolkit installed automatically; Linux (Ubuntu) patching</li>
+              <li><strong>Streaming:</strong> KEDA autoscaling for Kafka consumer pods</li>
+            </ul>
+            <ul class="mini-tags"><li>Kubernetes</li><li>Helm</li><li>Ansible</li><li>Docker</li><li>NVIDIA Container Toolkit</li><li>Ubuntu</li><li>KEDA</li><li>Kafka</li></ul>
+          </article>
+        </div>
+
+        <!-- AWS ↔ Azure service map -->
+        <div class="svc-map reveal">
+          <div class="svc-map-head">
+            <span class="svc-col-label">What it does</span>
+            <span class="svc-col-label brand"><span class="logo-tile sm"><img src="assets/icons/aws.svg" alt="" /></span>AWS</span>
+            <span class="svc-col-label brand"><span class="logo-tile sm"><img src="assets/icons/azure.svg" alt="" /></span>Azure</span>
+            <span class="svc-col-label svc-dup" aria-hidden="true">What it does</span>
+            <span class="svc-col-label brand svc-dup" aria-hidden="true"><span class="logo-tile sm"><img src="assets/icons/aws.svg" alt="" /></span>AWS</span>
+            <span class="svc-col-label brand svc-dup" aria-hidden="true"><span class="logo-tile sm"><img src="assets/icons/azure.svg" alt="" /></span>Azure</span>
+          </div>
+          <ul class="svc-rows">
+            <li><span>Kubernetes</span><span>EKS</span><span>AKS</span></li>
+            <li><span>Virtual machines</span><span>EC2</span><span>Virtual Machines</span></li>
+            <li><span>Private network</span><span>VPC</span><span>VNet</span></li>
+            <li><span>Firewall rules</span><span>Security Groups, NACLs</span><span>Network Security Groups</span></li>
+            <li><span>Identity &amp; access</span><span>IAM</span><span>Entra ID, RBAC</span></li>
+            <li><span>Keys &amp; secrets</span><span>KMS, Secrets Manager</span><span>Key Vault</span></li>
+            <li><span>Object storage</span><span>S3</span><span>Blob Storage</span></li>
+            <li><span>Block &amp; file storage</span><span>EBS, EFS</span><span>Managed Disks, Azure Files</span></li>
+            <li><span>Relational database</span><span>RDS</span><span>Azure SQL Database</span></li>
+            <li><span>DNS</span><span>Route 53</span><span>Azure DNS, Private DNS</span></li>
+            <li><span>CDN &amp; edge delivery</span><span>CloudFront</span><span>Front Door</span></li>
+            <li><span>Serverless functions</span><span>Lambda</span><span>Azure Functions</span></li>
+            <li><span>API gateway</span><span>API Gateway</span><span>API Management</span></li>
+            <li><span>Workflows</span><span>Step Functions</span><span>Logic Apps</span></li>
+            <li><span>Notifications &amp; events</span><span>SNS</span><span>Event Grid</span></li>
+            <li><span>Container registry</span><span>ECR</span><span>Container Registry (ACR)</span></li>
+            <li><span>Monitoring &amp; logs</span><span>CloudWatch</span><span>Azure Monitor</span></li>
+            <li><span>VPN access</span><span>Client VPN</span><span>VPN Gateway</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GPU ================= -->
+    <section class="section section-alt" id="gpu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">~/gpu</p>
+          <h2>GPUs &amp; edge AI devices I run</h2>
+        </div>
+        <p class="section-lead reveal">I'm the sole engineer for every GPU and edge AI device in the company, on-premise, at the edge and in two clouds, used for training, inference and LLM hosting.</p>
+        <!-- GPU illustrations (drawn, generic shapes) -->
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+          <defs>
+            <linearGradient id="g-shroud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3346"/><stop offset="1" stop-color="#151b28"/></linearGradient>
+            <linearGradient id="g-metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7eaef"/><stop offset="1" stop-color="#9aa3b1"/></linearGradient>
+            <linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1cf6b"/><stop offset="1" stop-color="#b8862b"/></linearGradient>
+            <g id="fan">
+              <circle r="27" fill="#0c111b" stroke="#3a4762" stroke-width="2"/>
+              <g class="blades" fill="#2b3650">
+                <path d="M0-4C8-14 6-22 0-24C-3-16-3-9 0-4Z"/><path d="M0-4C8-14 6-22 0-24C-3-16-3-9 0-4Z" transform="rotate(51)"/>
+                <path d="M0-4C8-14 6-22 0-24C-3-16-3-9 0-4Z" transform="rotate(103)"/><path d="M0-4C8-14 6-22 0-24C-3-16-3-9 0-4Z" transform="rotate(154)"/>
+                <path d="M0-4C8-14 6-22 0-24C-3-16-3-9 0-4Z" transform="rotate(206)"/><path d="M0-4C8-14 6-22 0-24C-3-16-3-9 0-4Z" transform="rotate(257)"/>
+                <path d="M0-4C8-14 6-22 0-24C-3-16-3-9 0-4Z" transform="rotate(309)"/>
+              </g>
+              <circle r="6" fill="#3a4762"/><circle r="2.5" fill="#76B900"/>
+            </g>
+          </defs>
+          <symbol id="art-desktop" viewBox="0 0 240 120">
+            <rect x="4" y="18" width="9" height="78" rx="2" fill="#8a94a6"/>
+            <rect x="12" y="20" width="222" height="72" rx="12" fill="url(#g-shroud)" stroke="#3a4762" stroke-width="1.5"/>
+            <use href="#fan" x="74" y="56"/><use href="#fan" x="168" y="56"/>
+            <rect x="12" y="86" width="222" height="4" fill="#76B900"/>
+            <rect x="52" y="92" width="118" height="9" rx="1.5" fill="url(#g-gold)"/>
+            <path d="M60 92v9M70 92v9M80 92v9M90 92v9M100 92v9M110 92v9M120 92v9M130 92v9M140 92v9M150 92v9M160 92v9" stroke="#8a6420" stroke-width="1"/>
+          </symbol>
+          <symbol id="art-dc" viewBox="0 0 240 120">
+            <rect x="4" y="22" width="9" height="74" rx="2" fill="#8a94a6"/>
+            <rect x="12" y="24" width="222" height="66" rx="6" fill="url(#g-metal)" stroke="#7d8696" stroke-width="1.5"/>
+            <path d="M28 32v50M38 32v50M48 32v50M58 32v50M68 32v50M78 32v50M88 32v50M98 32v50M108 32v50M118 32v50M128 32v50M138 32v50M148 32v50M158 32v50M168 32v50M178 32v50M188 32v50M198 32v50M208 32v50M218 32v50" stroke="#8b94a3" stroke-width="2.5"/>
+            <rect x="12" y="84" width="222" height="4" fill="#76B900"/>
+            <rect x="52" y="92" width="118" height="9" rx="1.5" fill="url(#g-gold)"/>
+            <path d="M60 92v9M70 92v9M80 92v9M90 92v9M100 92v9M110 92v9M120 92v9M130 92v9M140 92v9M150 92v9M160 92v9" stroke="#8a6420" stroke-width="1"/>
+          </symbol>
+          <symbol id="art-dc-small" viewBox="0 0 240 120">
+            <rect x="32" y="30" width="7" height="60" rx="2" fill="#8a94a6"/>
+            <rect x="38" y="32" width="172" height="54" rx="5" fill="url(#g-metal)" stroke="#7d8696" stroke-width="1.5"/>
+            <path d="M54 40v38M64 40v38M74 40v38M84 40v38M94 40v38M104 40v38M114 40v38M124 40v38M134 40v38M144 40v38M154 40v38M164 40v38M174 40v38M184 40v38M194 40v38" stroke="#8b94a3" stroke-width="2.5"/>
+            <rect x="38" y="80" width="172" height="4" fill="#76B900"/>
+            <rect x="66" y="88" width="90" height="9" rx="1.5" fill="url(#g-gold)"/>
+            <path d="M74 88v9M84 88v9M94 88v9M104 88v9M114 88v9M124 88v9M134 88v9M144 88v9" stroke="#8a6420" stroke-width="1"/>
+          </symbol>
+          <symbol id="art-jetson" viewBox="0 0 240 120">
+            <rect x="34" y="14" width="172" height="94" rx="8" fill="#123628" stroke="#2c5a45" stroke-width="1.5"/>
+            <path d="M44 24h20M44 30h14M176 24h20M182 30h14M44 98h30M166 98h30" stroke="#3f7a5d" stroke-width="2"/>
+            <rect x="70" y="24" width="100" height="72" rx="6" fill="url(#g-shroud)" stroke="#3a4762" stroke-width="1.5"/>
+            <use href="#fan" transform="translate(120 60) scale(0.95)"/>
+            <rect x="40" y="46" width="14" height="10" rx="1.5" fill="#9aa3b1"/><rect x="40" y="62" width="14" height="10" rx="1.5" fill="#9aa3b1"/>
+            <rect x="186" y="44" width="12" height="30" rx="1.5" fill="#9aa3b1"/>
+            <rect x="34" y="104" width="172" height="4" fill="#76B900"/>
+          </symbol>
+          <symbol id="art-mlsoc" viewBox="0 0 240 120">
+            <rect x="34" y="14" width="172" height="94" rx="8" fill="#14193a" stroke="#2f3770" stroke-width="1.5"/>
+            <path d="M44 24h20M176 24h20M44 98h30M166 98h30" stroke="#3b4590" stroke-width="2"/>
+            <rect x="88" y="32" width="64" height="56" rx="5" fill="#0b0f22" stroke="#4a55a8" stroke-width="1.5"/>
+            <path d="M96 32v-6M106 32v-6M116 32v-6M126 32v-6M136 32v-6M146 32v-6M96 94v-6M106 94v-6M116 94v-6M126 94v-6M136 94v-6M146 94v-6M88 40h-6M88 50h-6M88 60h-6M88 70h-6M88 80h-6M158 40h-6M158 50h-6M158 60h-6M158 70h-6M158 80h-6" stroke="#8a94c8" stroke-width="2"/>
+            <text x="120" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="13" fill="#c7cdf2">MLSoC</text>
+            <rect x="34" y="104" width="172" height="4" fill="#5b6cf0"/>
+          </symbol>
+        </svg>
+
+        <div class="gpu-banner reveal">
+          <span class="logo-tile lg"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span>
+          <div class="gpu-banner-text">
+            <strong>GPUs I have worked with</strong>
+            <span>Set up, upgraded and run for training, inference and LLM hosting</span>
+          </div>
+          <ul class="gpu-stats">
+            <li><b>9</b>NVIDIA GPU models</li>
+            <li><b>4</b>architectures</li>
+            <li><b>4</b>environments</li>
+          </ul>
+        </div>
+
+        <div class="gpu-group reveal">
+          <div class="gpu-group-head"><span class="logo-tile sm"><img src="assets/icons/nvidia.svg" alt="" /></span><h3>GeForce RTX</h3><span>On-premise workstations · training &amp; inference</span></div>
+          <ul class="gpu-grid">
+              <li class="gpu-card desktop">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-desktop"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">NVIDIA GeForce</span>
+                  <h4>RTX 5090</h4>
+                  <div class="gpu-meta"><span class="arch">Blackwell</span><span class="mem">32 GB</span></div>
+                  <div class="gpu-where"><span class="where onprem">On-prem</span></div>
+                </div>
+              </li>
+              <li class="gpu-card desktop">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-desktop"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">NVIDIA GeForce</span>
+                  <h4>RTX 5070</h4>
+                  <div class="gpu-meta"><span class="arch">Blackwell</span><span class="mem">12 GB</span></div>
+                  <div class="gpu-where"><span class="where onprem">On-prem</span></div>
+                </div>
+              </li>
+              <li class="gpu-card desktop">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-desktop"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">NVIDIA GeForce</span>
+                  <h4>RTX 3090</h4>
+                  <div class="gpu-meta"><span class="arch">Ampere</span><span class="mem">24 GB</span></div>
+                  <div class="gpu-where"><span class="where onprem">On-prem</span></div>
+                </div>
+              </li>
+          </ul>
+        </div>
+
+        <div class="gpu-group reveal">
+          <div class="gpu-group-head"><span class="logo-tile sm"><img src="assets/icons/aws.svg" alt="" /></span><h3>AWS GPU instances</h3><span>Amazon EC2 · training &amp; inference</span></div>
+          <ul class="gpu-grid">
+              <li class="gpu-card dc">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-dc"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">AWS EC2 · NVIDIA A100</span>
+                  <h4>P4d instances</h4>
+                  <div class="gpu-meta"><span class="arch">Ampere</span><span class="mem">A100 GPUs</span></div>
+                  <div class="gpu-where"><span class="where aws">Training</span><span class="where aws">Inference</span></div>
+                </div>
+              </li>
+              <li class="gpu-card dc-small">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-dc-small"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">AWS EC2 · NVIDIA T4</span>
+                  <h4>G4dn instances</h4>
+                  <div class="gpu-meta"><span class="arch">Turing</span><span class="mem">T4 · 16 GB</span></div>
+                  <div class="gpu-where"><span class="where aws">AWS</span></div>
+                </div>
+              </li>
+          </ul>
+        </div>
+
+        <div class="gpu-group reveal">
+          <div class="gpu-group-head"><span class="logo-tile sm"><img src="assets/icons/azure.svg" alt="" /></span><h3>Azure GPU virtual machines</h3><span>NVIDIA data center GPUs · training, inference &amp; LLM hosting</span></div>
+          <ul class="gpu-grid">
+              <li class="gpu-card dc">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-dc"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">Azure · NVIDIA Data Center</span>
+                  <h4>H100</h4>
+                  <div class="gpu-meta"><span class="arch">Hopper</span></div>
+                  <div class="gpu-where"><span class="where azure">Azure</span></div>
+                </div>
+              </li>
+              <li class="gpu-card dc">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-dc"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">Azure · NVIDIA Data Center</span>
+                  <h4>A100</h4>
+                  <div class="gpu-meta"><span class="arch">Ampere</span></div>
+                  <div class="gpu-where"><span class="where azure">Azure</span></div>
+                </div>
+              </li>
+              <li class="gpu-card dc-small">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-dc-small"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">Azure · NVIDIA Data Center</span>
+                  <h4>A10</h4>
+                  <div class="gpu-meta"><span class="arch">Ampere</span><span class="mem">24 GB</span></div>
+                  <div class="gpu-where"><span class="where azure">Azure</span></div>
+                </div>
+              </li>
+              <li class="gpu-card dc-small">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-dc-small"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">Azure · NVIDIA Data Center</span>
+                  <h4>T4</h4>
+                  <div class="gpu-meta"><span class="arch">Turing</span><span class="mem">16 GB</span></div>
+                  <div class="gpu-where"><span class="where azure">Azure</span></div>
+                </div>
+              </li>
+          </ul>
+        </div>
+
+        <div class="gpu-group reveal">
+          <div class="gpu-group-head"><span class="logo-tile sm"><img src="assets/icons/nvidia.svg" alt="" /></span><h3>Edge AI</h3><span>Fine-tuned, quantized models on-site</span></div>
+          <ul class="gpu-grid">
+              <li class="gpu-card jetson">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-jetson"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">NVIDIA Jetson</span>
+                  <h4>AGX Orin</h4>
+                  <div class="gpu-meta"><span class="arch">Ampere GPU</span><span class="mem">64 GB</span></div>
+                  <div class="gpu-where"><span class="where edge">Edge</span></div>
+                </div>
+              </li>
+              <li class="gpu-card jetson">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo"><img src="assets/icons/nvidia.svg" alt="NVIDIA" /></span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-jetson"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">NVIDIA Jetson</span>
+                  <h4>Orin Nano</h4>
+                  <div class="gpu-meta"><span class="arch">Ampere GPU</span></div>
+                  <div class="gpu-where"><span class="where edge">Edge</span></div>
+                </div>
+              </li>
+              <li class="gpu-card mlsoc">
+                <div class="gpu-art"><span class="logo-tile sm gpu-logo text-tile">SiMa</span><svg viewBox="0 0 240 120" aria-hidden="true"><use href="#art-mlsoc"/></svg></div>
+                <div class="gpu-info">
+                  <span class="gpu-line">SiMa.ai</span>
+                  <h4>MLSoC</h4>
+                  <div class="gpu-meta"><span class="arch">ML accelerator</span></div>
+                  <div class="gpu-where"><span class="where edge">Edge</span></div>
+                </div>
+              </li>
+          </ul>
+        </div>
+
+        <div class="gpu-stack reveal">
+          <div><span>Drivers &amp; runtime</span>NVIDIA drivers, CUDA, cuDNN, Container Toolkit</div>
+          <div><span>Orchestration</span>NVIDIA GPU Operator on Kubernetes</div>
+          <div><span>Sharing</span>MIG and time-slicing</div>
+          <div><span>Serving</span>Triton, TensorRT, ONNX, Ollama (Qwen)</div>
+          <div><span>Monitoring</span>DCGM Exporter, Prometheus, Grafana</div>
+        </div>
+
+        <!-- Edge AI deployments -->
+        <div class="edge-ai reveal">
+          <div class="edge-ai-text">
+            <p class="card-kicker">Edge AI deployments</p>
+            <h3>Fine-tuned, quantized models running on edge devices</h3>
+            <p>I take models that are fine-tuned on our training GPUs, quantize them to fit the memory and power limits of edge hardware, and deploy them on <strong>NVIDIA Jetson</strong> and <strong>SiMa.ai</strong> devices, so computer vision inference runs on-site, next to the cameras.</p>
+            <ol class="edge-steps">
+              <li><span>1</span>Fine-tune</li>
+              <li><span>2</span>Quantize</li>
+              <li><span>3</span>Optimize per device</li>
+              <li><span>4</span>Deploy &amp; run on device</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Experience ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">~/experience</p>
+          <h2>Experience</h2>
+        </div>
+
+        <article class="job reveal">
+          <header class="job-head">
+            <div>
+              <h3>DevOps and MLOps Engineer <span class="at">@ Eizen.ai</span></h3>
+              <p class="job-sub">AI product startup building computer vision and agentic AI products</p>
+            </div>
+            <div class="job-meta">
+              <span class="pill"><span class="live-dot"></span>Oct 2024 – Present</span>
+              <span class="job-loc">Hyderabad, India</span>
+            </div>
+          </header>
+
+          <div class="tabs" role="tablist" aria-label="Experience areas">
+            <button class="tab active" role="tab" aria-selected="true" aria-controls="tab-cloud" id="t-cloud">Cloud &amp; IaC</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tab-cicd" id="t-cicd" tabindex="-1">CI/CD &amp; Kubernetes</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tab-gpu" id="t-gpu" tabindex="-1">GPU &amp; Model Serving</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="tab-ml" id="t-ml" tabindex="-1">MLOps &amp; Observability</button>
+          </div>
+
+          <div class="tab-panel active" role="tabpanel" id="tab-cloud" aria-labelledby="t-cloud">
+            <ul class="highlights">
+              <li><strong>Terraform:</strong> Wrote and maintain modular Terraform for AWS and Azure. The AWS modules cover networking, EKS (including GPU node groups), EC2, storage, KMS and DNS across dev, QA, staging and production, each with its own S3 remote state. I also imported existing resources into Terraform.</li>
+              <li><strong>AWS &amp; Azure networking and security:</strong> Designed VPCs with public and private subnets, route tables, NAT and Internet Gateways, security groups and NACLs. Set up least-privilege IAM, KMS-encrypted S3, and Secrets Manager for Kubernetes. I built the Azure equivalents too: VNets, Network Security Groups, Entra ID RBAC and Key Vault.</li>
+              <li><strong>Private client infrastructure:</strong> Used Terraform to deploy an isolated Azure environment for a global industrial automation client, with VNets, Private DNS, VPN-only access and RBAC. I run the same private setup on AWS.</li>
+              <li><strong>Multi-site deployment platform:</strong> Built an Ansible framework that deploys about 30 containerized AI services to on-prem edge servers and AWS EC2 from one control node. It uses a Python dynamic inventory built from a CSV, deploys the central server first and then the edge nodes in parallel batches, and runs pre-flight checks. Fleet-wide deployment went from manual, server-by-server setup to a single command.</li>
+              <li><strong>Operations:</strong> Patch Linux servers, manage RDS backups and test the restores, and run Ansible playbooks for status checks, container inventory reports and per-host CPU, memory, disk, GPU and CUDA reports.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="tab-cicd" aria-labelledby="t-cicd" hidden>
+            <ul class="highlights">
+              <li><strong>CI/CD:</strong> Built Jenkins pipelines for 30+ microservices (Python, Java Spring Boot, React and AI services) with SonarQube, Trivy and Dependency-Track gates that fail the build on high or critical CVEs. Now introducing Argo CD for GitOps.</li>
+              <li><strong>Dependency scanning:</strong> Set up OWASP Dependency-Track in the pipelines to analyze dependencies across Java, React, Python and C++ projects. The pipeline breaks whenever a vulnerability is flagged, so vulnerable libraries never ship.</li>
+              <li><strong>Pipeline speed:</strong> Cut AI service pipeline time from 15 to 8 minutes. Prebuilt CUDA-optimized base images replaced installing Transformers and tensor libraries on every build, and cleanup moved to after deployment.</li>
+              <li><strong>Kubernetes:</strong> Set up the on-premise Kubernetes cluster and run 30+ applications across it and Amazon EKS using Docker, Helm, and blue-green deployments with rollback.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="tab-gpu" aria-labelledby="t-gpu" hidden>
+            <ul class="highlights">
+              <li><strong>Inference optimization:</strong> Redesigned the production computer vision inference pipeline with Triton, TensorRT, ONNX and batched GPU inference. Throughput rose from 5–10 to 30 FPS per video stream, and GPU utilization from 10% to 85%.</li>
+              <li><strong>GPU node groups:</strong> Provisioned Amazon EKS with Terraform and three GPU node groups for training, inference and LLM hosting. Training jobs scale GPU nodes up and back down to cut idle cost.</li>
+              <li><strong>GPU sharing:</strong> Let multiple AI workloads share GPUs with NVIDIA GPU Operator, time-slicing and MIG, instead of giving each workload its own GPU.</li>
+              <li><strong>LLM serving:</strong> Deployed and operate a self-hosted Ollama service that runs Qwen models on company GPUs. It is the LLM backend for the product's agentic conversation features.</li>
+              <li><strong>GPU fleet ownership:</strong> Sole engineer for all on-premise, AWS and Azure GPU systems, including AWS EC2 P4d (NVIDIA A100) instances for training and inference and G4dn (NVIDIA T4) instances. I upgrade and maintain NVIDIA drivers, CUDA, cuDNN and NVIDIA Container Toolkit for training and inference workloads.</li>
+              <li><strong>Edge AI deployment:</strong> Deployed fine-tuned, quantized models on NVIDIA Jetson AGX Orin 64GB, NVIDIA Jetson Orin Nano and SiMa.ai MLSoC devices, so computer vision inference runs on-site.</li>
+            </ul>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="tab-ml" aria-labelledby="t-ml" hidden>
+            <ul class="highlights">
+              <li><strong>MLOps:</strong> Set up and maintain DVC to version all training data and models, with Jenkins-driven retraining and promotion of models from staging to production.</li>
+              <li><strong>Streaming autoscaling:</strong> Set up KEDA-based autoscaling for Kafka inference consumers. I also proposed a custom coordinator that distributes topics across pods, scales on workload, and removes idle pods first.</li>
+              <li><strong>Observability:</strong> Set up centralized monitoring, logging and alerting for clusters, cloud resources, applications and GPUs with Prometheus, Grafana, Loki, Alertmanager, CloudWatch and DCGM Exporter.</li>
+            </ul>
+          </div>
+        </article>
+
+        <div class="edu-grid">
+          <article class="card reveal">
+            <p class="card-kicker">Education</p>
+            <h3>B.Tech in Computer Science</h3>
+            <p class="muted">Vaagdevi Engineering College, Warangal</p>
+            <span class="pill">Jul 2020 – Jun 2024</span>
+          </article>
+          <article class="card reveal">
+            <p class="card-kicker">Certifications &amp; Training</p>
+            <ul class="cert-list">
+              <li>
+                <span class="logo-tile"><img src="assets/icons/aws.svg" alt="" /></span>
+                <div>
+                  <a href="https://www.credly.com/badges/9542d243-0576-4c79-8336-289b91950079/public_url" target="_blank" rel="noopener">
+                    <strong>AWS Certified Cloud Practitioner</strong>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                  </a>
+                  <span class="muted">Amazon Web Services · verify on Credly</span>
+                </div>
+              </li>
+              <li>
+                <span class="logo-tile"><img src="assets/icons/aws.svg" alt="" /></span>
+                <div>
+                  <strong>AWS re/Start Program</strong>
+                  <span class="muted">Cloud training, Magic Bus India Foundation</span>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Skills ================= -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">~/skills</p>
+          <h2>Technical skills</h2>
+        </div>
+        <div class="skills">
+          <div class="skill-group reveal">
+            <h3><span class="logo-tile sm"><img src="assets/icons/aws.svg" alt="" /></span>AWS</h3>
+            <ul class="tags"><li>EKS</li><li>EC2</li><li>VPC</li><li>Security Groups</li><li>NACLs</li><li>IAM</li><li>KMS</li><li>Secrets Manager</li><li>S3</li><li>RDS</li><li>EBS</li><li>EFS</li><li>Route 53</li><li>CloudFront</li><li>Lambda</li><li>API Gateway</li><li>Step Functions</li><li>SNS</li><li>ECR</li><li>CloudWatch</li><li>Client VPN</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="logo-tile sm"><img src="assets/icons/azure.svg" alt="" /></span>Azure</h3>
+            <ul class="tags"><li>AKS</li><li>Virtual Machines</li><li>VNets</li><li>Network Security Groups</li><li>Entra ID</li><li>RBAC</li><li>Key Vault</li><li>Blob Storage</li><li>Managed Disks</li><li>Azure Files</li><li>Azure SQL Database</li><li>Azure DNS</li><li>Private DNS</li><li>Front Door</li><li>Azure Functions</li><li>API Management</li><li>Logic Apps</li><li>Event Grid</li><li>Container Registry</li><li>Azure Monitor</li><li>VPN Gateway</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="logo-tile sm"><img src="assets/icons/terraform.svg" alt="" /></span>IaC &amp; Configuration</h3>
+            <ul class="tags">
+              <li><img src="assets/icons/terraform.svg" alt="" />Terraform</li><li>Modules</li><li>Remote State</li><li>Import</li>
+              <li><img src="assets/icons/ansible.svg" alt="" />Ansible</li><li>Playbooks &amp; Roles</li><li>Dynamic Inventory (Python)</li><li>Custom Plugins</li><li>Serial &amp; Batch Rollouts</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="logo-tile sm"><img src="assets/icons/kubernetes.svg" alt="" /></span>Containers &amp; CI/CD</h3>
+            <ul class="tags">
+              <li><img src="assets/icons/kubernetes.svg" alt="" />Kubernetes</li><li><img src="assets/icons/docker.svg" alt="" />Docker</li><li><img src="assets/icons/helm.svg" alt="" />Helm</li><li>KEDA</li><li>Ingress</li><li>Blue-Green</li>
+              <li><img src="assets/icons/jenkins.svg" alt="" />Jenkins</li><li><img src="assets/icons/github-actions.svg" alt="" />GitHub Actions</li><li><img src="assets/icons/argocd.svg" alt="" />Argo CD</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="logo-tile sm"><img src="assets/icons/nvidia.svg" alt="" /></span>GPU Infrastructure</h3>
+            <ul class="tags"><li>NVIDIA GPU Operator</li><li>MIG</li><li>Time-Slicing</li><li>CUDA</li><li>cuDNN</li><li>NVIDIA Container Toolkit</li><li>GPU Node-Group Autoscaling</li><li>AWS EC2 P4d (A100)</li><li>AWS EC2 G4dn (T4)</li><li>NVIDIA Jetson</li><li>SiMa.ai MLSoC</li></ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="logo-tile sm"><img src="assets/icons/onnx.svg" alt="" /></span>Model Serving &amp; MLOps</h3>
+            <ul class="tags">
+              <li>Triton Inference Server</li><li>KServe</li><li>TensorRT</li><li><img src="assets/icons/onnx.svg" alt="" />ONNX</li><li>Batched Inference</li>
+              <li><img src="assets/icons/ollama.svg" alt="" />Ollama (Qwen)</li><li><img src="assets/icons/dvc.svg" alt="" />DVC</li><li>Model Versioning</li><li>Retraining Pipelines</li><li>Model Quantization</li><li>Fine-tuned Model Deployment</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="logo-tile sm"><img src="assets/icons/prometheus.svg" alt="" /></span>DevSecOps &amp; Monitoring</h3>
+            <ul class="tags">
+              <li><img src="assets/icons/trivy.svg" alt="" />Trivy</li><li><img src="assets/icons/sonarqube.svg" alt="" />SonarQube</li><li><img src="assets/icons/dependency-track.svg" alt="" />Dependency-Track</li>
+              <li><img src="assets/icons/prometheus.svg" alt="" />Prometheus</li><li><img src="assets/icons/grafana.svg" alt="" />Grafana</li><li>Loki</li><li>Alertmanager</li><li>DCGM Exporter</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="logo-tile sm"><img src="assets/icons/ubuntu.svg" alt="" /></span>Linux, Scripting &amp; Data</h3>
+            <ul class="tags">
+              <li><img src="assets/icons/ubuntu.svg" alt="" />Linux (Ubuntu)</li><li><img src="assets/icons/python.svg" alt="" />Python</li><li><img src="assets/icons/bash.svg" alt="" />Bash</li><li><img src="assets/icons/git.svg" alt="" />Git</li>
+              <li><img src="assets/icons/kafka.svg" alt="" />Apache Kafka</li><li><img src="assets/icons/postgresql.svg" alt="" />PostgreSQL</li><li><img src="assets/icons/mysql.svg" alt="" />MySQL</li><li><img src="assets/icons/mongodb.svg" alt="" />MongoDB</li><li><img src="assets/icons/redis.svg" alt="" />Redis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Contact ================= -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="kicker">~/contact</p>
+          <h2>Let's talk infrastructure.</h2>
+          <p>I'm open to conversations about DevOps, cloud, MLOps and AI infrastructure roles. The quickest way to reach me is email or LinkedIn.</p>
+          <div class="contact-actions">
+            <a href="mailto:karthikpatel300@gmail.com" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              karthikpatel300@gmail.com
+            </a>
+            <button class="btn btn-ghost" id="copyEmail" data-email="karthikpatel300@gmail.com">Copy email</button>
+            <a href="https://linkedin.com/in/karthik-byroni" target="_blank" rel="noopener" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="#0A66C2" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+          <p class="contact-loc">Based in Hyderabad, India</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Karthik Byroni</p>
+      <p class="footer-status"><span class="live-dot"></span>All systems operational</p>
+      <a href="#top" class="to-top">Back to top <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
